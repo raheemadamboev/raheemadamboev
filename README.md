@@ -56,4 +56,4 @@
 
 <img src="https://github-readme-stats.vercel.app/api?username=raheemadamboev&count_private=true&show_icons=true&theme=tokyonight&hide=contribs&card_width=495" /><br>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=raheemadamboev&theme=tokyonight" /><br>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raheemadamboev&layout=compact&theme=tokyonight&langs_count=10&hide=html,purebasic,scss,css,objective-c,go&card_width=495" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raheemadamboev&layout=compact&theme=tokyonight&langs_count=10&hide=html,purebasic,scss,css,objective-c,go,ruby&card_width=495" />

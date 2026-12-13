@@ -4,22 +4,37 @@
 - ✌🏻 Looking forward to collaborating with other developers.
 - 📫 I'm available to answer your questions related to programming on any platform. Just connect with me :)
   
+## My apps
+
+<p>
+ <a href="https://play.google.com/store/apps/dev?id=5173702047357476752"><img src="https://img.shields.io/badge/Play%20Store-00875f?style=for-the-badge&logo=google&logoColor=white" alt="Play Store"></a>
+ <a href="https://apps.apple.com/uz/developer/rakhimboy-adamboev/id1804725498"><img src="https://img.shields.io/badge/App%20Store-7f8c8d?style=for-the-badge&logo=apple&logoColor=white" alt="App Store"></a>
+ <a href="https://appgallery.huawei.com/#/app/C104420391"><img src="https://img.shields.io/badge/App%20Gallery-e14258?style=for-the-badge&logo=huawei&logoColor=white" alt="App Gallery"></a>
+ <a href="https://github.com/raheemadamboev/portfolio"><img src="https://img.shields.io/badge/Portfolio-35006a?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"></a>
+</p>
+
+## Blogs
+
+<p>
+ <a href="https://telegram.me/raheem_adamboev"><img src="https://img.shields.io/badge/Blog-26a5e4?style=for-the-badge&logo=telegram&logoColor=white" alt="Blog"></a>
+ <a href="https://medium.com/@raheemadamboev"><img src="https://img.shields.io/badge/Medium-444444?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+</p>
+
+## Social
+
+<p>
+ <a href="https://www.instagram.com/raheemadamboev"><img src="https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+ <a href="https://www.youtube.com/@raheemadamboev"><img src="https://img.shields.io/badge/YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+ <a href="https://x.com/raheemadamboev"><img src="https://img.shields.io/badge/X-444444?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+ <a href="https://stackoverflow.com/users/raheemadamboev"><img src="https://img.shields.io/badge/StackOverflow-f58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="StackOverflow"></a>
+</p>
+
 ## Connect with me
 
 <p>
  <a href="mailto:raheemadamboev@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
- <a href="https://play.google.com/store/apps/dev?id=5173702047357476752"><img src="https://img.shields.io/badge/Play%20Store-00875f?style=for-the-badge&logo=google&logoColor=white" alt="Play Store"></a>
- <a href="https://apps.apple.com/uz/developer/rakhimboy-adamboev/id1804725498"><img src="https://img.shields.io/badge/App%20Store-7f8c8d?style=for-the-badge&logo=apple&logoColor=white" alt="App Store"></a>
- <a href="https://appgallery.huawei.com/#/app/C104420391"><img src="https://img.shields.io/badge/App%20Gallery-e14258?style=for-the-badge&logo=huawei&logoColor=white" alt="App Gallery"></a><br>
- <a href="https://github.com/raheemadamboev/portfolio"><img src="https://img.shields.io/badge/Portfolio-35006a?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"></a>
- <a href="https://stackoverflow.com/users/raheemadamboev"><img src="https://img.shields.io/badge/StackOverflow-f58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="StackOverflow"></a>
- <a href="http://linkedin.com/in/raheemadamboev"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIwLjQ1IDIwLjQ1aC0zLjU1di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MnYxLjU2aC4wNGMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMiAyLjA2IDIuMDYgMCAwIDEgMCA0LjEyek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn"></a>
- <a href="https://telegram.me/raheem_adamboev"><img src="https://img.shields.io/badge/Blog-26a5e4?style=for-the-badge&logo=telegram&logoColor=white" alt="Blog"></a><br>
- <a href="https://medium.com/@raheemadamboev"><img src="https://img.shields.io/badge/Medium-444444?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
- <a href="https://x.com/raheemadamboev"><img src="https://img.shields.io/badge/X-444444?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
  <a href="https://telegram.me/raheemadamboev"><img src="https://img.shields.io/badge/Telegram-26a5e4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
- <a href="https://www.instagram.com/raheemadamboev"><img src="https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
- <a href="https://www.youtube.com/@raheemadamboev"><img src="https://img.shields.io/badge/YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+ <a href="http://linkedin.com/in/raheemadamboev"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIwLjQ1IDIwLjQ1aC0zLjU1di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MnYxLjU2aC4wNGMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMiAyLjA2IDIuMDYgMCAwIDEgMCA0LjEyek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ## Programming languages

@@ -28,6 +28,7 @@
  <a href="https://www.instagram.com/raheemadamboev"><img src="https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
  <a href="https://www.youtube.com/@raheemadamboev"><img src="https://img.shields.io/badge/YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
  <a href="https://x.com/raheemadamboev"><img src="https://img.shields.io/badge/X-444444?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+ <a href="https://www.reddit.com/user/raheemadamboev/"><img src="https://img.shields.io/badge/Reddit-ff4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"></a>
  <a href="https://stackoverflow.com/users/raheemadamboev"><img src="https://img.shields.io/badge/StackOverflow-f58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="StackOverflow"></a>
 </p>
 

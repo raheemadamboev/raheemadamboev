@@ -4,6 +4,7 @@
 - ✌🏻 Looking forward to collaborating with other developers.
 - 📫 I'm available to answer your questions related to programming on any platform. Just connect with me :)
 - 🏔️ Outside software engineering, I'm super into sports, hiking, cars, music, gaming, reading and movies.
+- 🧠 Perfectionist with a restless mind since childhood. Can't help it, so I embrace it.
   
 ## My apps
 
